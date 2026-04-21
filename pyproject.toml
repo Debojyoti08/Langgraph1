@@ -1,0 +1,19 @@
+[project]
+name = "langgraphagent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "langchain>=1.2.15",
+    "langchain-community>=0.4.1",
+    "langchain-groq>=1.1.2",
+    "langchain-mcp-adapters>=0.2.2",
+    "langchain-ollama>=1.1.0",
+    "langchain-tavily>=0.2.17",
+    "langgraph>=1.1.6",
+    "langsmith>=0.7.31",
+    "mcp>=1.27.0",
+    "python-dotenv>=1.2.2",
+]
