@@ -9,3 +9,12 @@ langchain-tavily
 langchain-mcp-adapters
 mcp
 langchain-community
+fastapi
+uvicorn
+jupyter
+langchain-text-splitters
+bs4
+odfpy
+pymupdf
+torch
+scikit-learn
